@@ -1,0 +1,1 @@
+C:\Users\chillpill\AppData\Local\Python\pythoncore-3.14-64\python.exe -m uvicorn main:app --reload --port 8000

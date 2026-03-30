@@ -1,0 +1,29 @@
+name: iot_dashboard
+description: IoT Digital Twin Dashboard for wind turbine monitoring
+publish_to: 'none'
+version: 1.0.0+1
+ 
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+ 
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP requests to REST endpoints
+  http: ^1.2.0
+  
+  # WebSocket connection for live data
+  web_socket_channel: ^2.4.0
+  
+  # Charts for sensor data visualization
+  fl_chart: ^0.67.0
+  
+  # State management
+  provider: ^6.1.2
+ 
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
